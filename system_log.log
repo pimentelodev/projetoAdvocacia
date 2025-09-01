@@ -1,0 +1,8 @@
+2025-08-18 08:43:09,828 - ERROR - Erro no login: 'MainApplication' object has no attribute 'create_menu_programador_tab'
+Traceback (most recent call last):
+  File "C:\Users\Naytson\PycharmProjects\Projeto advocacia\main.py", line 129, in login
+    main_app = MainApplication(main_app_window, user_role)
+  File "C:\Users\Naytson\PycharmProjects\Projeto advocacia\main.py", line 491, in __init__
+    ("Menu Programador", self.create_menu_programador_tab)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainApplication' object has no attribute 'create_menu_programador_tab'
